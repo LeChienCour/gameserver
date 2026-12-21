@@ -54,8 +54,10 @@ lambda_functions = {
 }
 
 # Feature & FinOps Flags
-enable_echo_mode         = false # set true only to test alone (audio comes back to you)
+# enable_echo_mode: set true only to test alone (your audio comes back to you)
+# enable_custom_authorizer: validates the API key stored in SSM on $connect
+enable_echo_mode         = false
 enable_direct_broadcast  = true
 enable_audio_archival    = false
 max_voice_distance       = 64
-enable_custom_authorizer = true  # validates the API key stored in SSM on $connect
+enable_custom_authorizer = true
