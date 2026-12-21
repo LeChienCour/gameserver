@@ -68,7 +68,7 @@ variable "lambda_authorizer_invoke_arn" {
 variable "enable_custom_authorizer" {
   description = "Enable custom Lambda authorizer on the WebSocket $connect route"
   type        = bool
-  default     = false
+  default     = true
 }
 
 # Optional VPC Configuration

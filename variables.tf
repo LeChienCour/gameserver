@@ -109,9 +109,9 @@ variable "log_retention_days" {
 
 # Feature & FinOps Flags
 variable "enable_echo_mode" {
-  description = "Enable echo mode for audio processing"
+  description = "Echo audio back to the sender (testing only; keep false for real sessions)"
   type        = bool
-  default     = true
+  default     = false
 }
 
 variable "enable_direct_broadcast" {
@@ -133,9 +133,9 @@ variable "max_voice_distance" {
 }
 
 variable "enable_custom_authorizer" {
-  description = "Enable custom Lambda authorizer on the WebSocket $connect route"
+  description = "Enable the Lambda authorizer on the WebSocket $connect route (API key from SSM). Disabling it leaves $connect open to anyone."
   type        = bool
-  default     = false
+  default     = true
 }
 
 # Lambda Configuration
