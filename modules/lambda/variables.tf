@@ -114,9 +114,9 @@ variable "lambda_architecture" {
 }
 
 variable "enable_echo_mode" {
-  description = "Enable echo mode for audio broadcasting"
+  description = "Echo audio back to the sender (testing only)"
   type        = bool
-  default     = true
+  default     = false
 }
 
 variable "enable_direct_broadcast" {
